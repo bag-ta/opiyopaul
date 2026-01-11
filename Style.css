@@ -1,0 +1,57 @@
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+
+.hero {
+  background: #2563eb;
+  color: white;
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.hero .btn {
+  display: inline-block;
+  background: white;
+  color: #2563eb;
+  padding: 12px 20px;
+  text-decoration: none;
+  border-radius: 5px;
+  margin-top: 20px;
+}
+
+section {
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.services .service-box {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.services div div {
+  background: #f1f1f1;
+  padding: 20px;
+  width: 200px;
+  border-radius: 5px;
+}
+
+footer {
+  background: #111;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+  .services .service-box {
+    flex-direction: column;
+    align-items: center;
+  }
+}
